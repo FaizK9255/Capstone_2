@@ -2,8 +2,8 @@
 
 A Python (pandas, NumPy, Matplotlib) analysis of Emporium sales data for the **Connecticut** and **New York** territories in the East region.
 
-🎥 **Video presentation:** [Watch on Google Drive](https://drive.google.com/file/d/142SNwi6hmKvucv5_fX145mqR5J7ChkhJ/view?usp=sharing)
-
+**Video Presentation:** [Watch on Google Drive](https://drive.google.com/file/d/142SNwi6hmKvucv5_fX145mqR5J7ChkhJ/view?usp=sharing)
+**Powerpoint Presentation** [Click Here](https://yearuptemp-my.sharepoint.com/:p:/g/personal/fkhan_my_yearupunited_org/IQCPqXQ8f3hOR540xLz9IrQyAaXJbWbgy3j63BQkipjsclw?e=6X7iDh)
 ## Data Sets
 `StoreSales.csv`, `StoreDetail.csv`, `products.csv`, `ProductCategories.csv`, `customer_list.csv`
 
